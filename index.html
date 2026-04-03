@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Napoli Pastas and More — Authentic Italian in Kitsilano, Vancouver</title>
+  <meta name="description" content="Napoli Pastas and More — Authentic Italian restaurant in Kitsilano, Vancouver. Handmade pastas, lobster ravioli, green pesto gnocchi, tiramisu. Rated 4.9★ by 129 happy guests." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">
+        <i data-lucide="utensils" class="nav__logo-icon"></i>
+        <span>Napoli Pastas</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit Us</a></li>
+        <li><a href="tel:6047323727" class="nav__cta">Reserve a Table</a></li>
+      </ul>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu__close" id="menuClose" aria-label="Close menu">✕</button>
+    <ul>
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#visit">Visit Us</a></li>
+      <li><a href="tel:6047323727">Call to Reserve</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="images/hero-restaurant.jpg" alt="Warm Italian restaurant interior" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Kitsilano, Vancouver</p>
+      <h1 class="hero__title">
+        Napoli<br />
+        <em>Pastas &amp; More</em>
+      </h1>
+      <p class="hero__subtitle">Handcrafted Italian cuisine made with love, one plate at a time.</p>
+      <div class="hero__stars" aria-label="4.9 out of 5 stars — 129 reviews">
+        <span class="stars">★★★★★</span>
+        <span class="hero__rating">4.9</span>
+        <span class="hero__reviews">· 129 reviews</span>
+      </div>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--primary">Explore Our Menu</a>
+        <a href="#visit" class="btn btn--ghost">Find Us</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- BADGES -->
+  <section class="badges">
+    <div class="badges__inner">
+      <div class="badge">
+        <i data-lucide="utensils" class="badge__icon"></i>
+        <span class="badge__text">Dine-in &amp; Takeout</span>
+      </div>
+      <div class="badge">
+        <i data-lucide="credit-card" class="badge__icon"></i>
+        <span class="badge__text">All Payments Accepted</span>
+      </div>
+      <div class="badge">
+        <i data-lucide="accessibility" class="badge__icon"></i>
+        <span class="badge__text">Wheelchair Accessible</span>
+      </div>
+      <div class="badge">
+        <i data-lucide="banknote" class="badge__icon"></i>
+        <span class="badge__text">$10–$20 Per Person</span>
+      </div>
+      <div class="badge">
+        <i data-lucide="car" class="badge__icon"></i>
+        <span class="badge__text">Parking Nearby</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about__inner">
+      <div class="about__image-col">
+        <div class="about__image-stack">
+          <img src="images/cozy-dining.jpg" alt="Cozy Italian dining atmosphere" class="about__img about__img--back" />
+          <img src="images/food-spread.jpg" alt="Beautiful Italian food spread" class="about__img about__img--front" />
+        </div>
+      </div>
+      <div class="about__text-col">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">A Little Corner of Naples<br /><em>in the Heart of Kitsilano</em></h2>
+        <p class="about__body">
+          Tucked into the vibrant streets of Kitsilano, Napoli Pastas and More is a labour of love — an intimate, owner-operated trattoria where every dish is prepared from scratch with real Italian spirit.
+        </p>
+        <p class="about__body">
+          With only a handful of tables, you'll always feel like a welcome guest rather than just a customer. Our red gingham tablecloths, warm lighting, and the scent of simmering sauces set the scene for a meal you'll want to repeat again and again.
+        </p>
+        <div class="about__stats">
+          <div class="about__stat">
+            <span class="about__stat-number">4.9<span class="about__stat-star">★</span></span>
+            <span class="about__stat-label">Google Rating</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-number">129</span>
+            <span class="about__stat-label">Happy Reviews</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-number">100<span class="about__stat-pct">%</span></span>
+            <span class="about__stat-label">Made From Scratch</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <div class="menu__inner">
+      <div class="menu__header">
+        <p class="section-eyebrow">What We Serve</p>
+        <h2 class="section-title">Our Menu</h2>
+        <p class="menu__subtitle">Fresh ingredients. Real Italian recipes. Unforgettable flavours.</p>
+      </div>
+
+      <!-- Category tabs -->
+      <div class="menu__tabs" role="tablist">
+        <button class="menu-tab active" data-category="all"     role="tab" aria-selected="true">All</button>
+        <button class="menu-tab"        data-category="starters" role="tab" aria-selected="false">Starters</button>
+        <button class="menu-tab"        data-category="pastas"   role="tab" aria-selected="false">Pastas &amp; Mains</button>
+        <button class="menu-tab"        data-category="desserts" role="tab" aria-selected="false">Desserts</button>
+      </div>
+
+      <!-- Menu cards grid -->
+      <div class="menu__grid">
+
+        <div class="menu-card" data-category="starters">
+          <div class="menu-card__img-wrap">
+            <img src="images/caesar-salad.jpg" alt="Caesar Salad" loading="lazy" />
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__title-row">
+              <h3>Caesar Salad</h3>
+              <span class="menu-card__price">$10</span>
+            </div>
+            <p>Crisp romaine, house-made dressing, golden croutons, shaved Parmesan.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pastas">
+          <div class="menu-card__img-wrap">
+            <img src="images/spaghetti.jpg" alt="Spaghetti" loading="lazy" />
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__title-row">
+              <h3>Spaghetti</h3>
+              <span class="menu-card__price">$14</span>
+            </div>
+            <p>Classic tomato sauce, fresh basil, Parmesan.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pastas">
+          <div class="menu-card__img-wrap">
+            <img src="images/fettuccine.jpg" alt="Fettuccine" loading="lazy" />
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__title-row">
+              <h3>Fettuccine</h3>
+              <span class="menu-card__price">$15</span>
+            </div>
+            <p>Rich Alfredo or house tomato sauce.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pastas">
+          <div class="menu-card__img-wrap">
+            <img src="images/pesto-cream.jpg" alt="Creamy Pesto Pasta" loading="lazy" />
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__title-row">
+              <h3>Creamy Pesto Pasta</h3>
+              <span class="menu-card__price">$15</span>
+            </div>
+            <p>Pesto cream sauce, pine nuts, Parmesan.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pastas">
+          <div class="menu-card__img-wrap">
+            <img src="images/gnocchi.jpg" alt="Green Pesto Gnocchi" loading="lazy" />
+            <span class="menu-card__badge">Must Try</span>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__title-row">
+              <h3>Green Pesto Gnocchi</h3>
+              <span class="menu-card__price">$16</span>
+            </div>
+            <p>"They melted in your mouth" — fluffy potato gnocchi, vibrant basil pesto.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pastas">
+          <div class="menu-card__img-wrap">
+            <img src="images/pappardelle.jpg" alt="Pappardelle" loading="lazy" />
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__title-row">
+              <h3>Pappardelle</h3>
+              <span class="menu-card__price">$16</span>
+            </div>
+            <p>Wide egg ribbons, slow-cooked tomato ragù.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pastas">
+          <div class="menu-card__img-wrap">
+            <img src="images/pasta-carbonara.jpg" alt="Carbonara" loading="lazy" />
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__title-row">
+              <h3>Carbonara</h3>
+              <span class="menu-card__price">$17</span>
+            </div>
+            <p>Guanciale, silky egg yolk sauce, Pecorino Romano.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pastas">
+          <div class="menu-card__img-wrap">
+            <img src="images/pasta-general.jpg" alt="Mushroom Pappardelle" loading="lazy" />
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__title-row">
+              <h3>Mushroom Pappardelle</h3>
+              <span class="menu-card__price">$17</span>
+            </div>
+            <p>Wild mushrooms, cream, fresh herbs.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pastas">
+          <div class="menu-card__img-wrap">
+            <img src="images/beef-mushroom.jpg" alt="Beef and Mushroom Pasta" loading="lazy" />
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__title-row">
+              <h3>Beef &amp; Mushroom Pasta</h3>
+              <span class="menu-card__price">$18</span>
+            </div>
+            <p>Slow-braised beef, porcini, rich red wine sauce.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pastas">
+          <div class="menu-card__img-wrap">
+            <img src="images/ravioli.jpg" alt="Lobster Ravioli" loading="lazy" />
+            <span class="menu-card__badge">Fan Favourite</span>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__title-row">
+              <h3>Lobster Ravioli</h3>
+              <span class="menu-card__price">$19</span>
+            </div>
+            <p>House-made ravioli, lobster filling, silky cream sauce.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="desserts">
+          <div class="menu-card__img-wrap">
+            <img src="images/tiramisu.jpg" alt="Tiramisu" loading="lazy" />
+            <span class="menu-card__badge menu-card__badge--gold">20+ Rave Reviews</span>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__title-row">
+              <h3>Tiramisu</h3>
+              <span class="menu-card__price">$9</span>
+            </div>
+            <p>Espresso ladyfingers, mascarpone cream, dark cocoa dusting.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="menu__note">* Prices are estimates. Please call or visit for the current menu.</p>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews" id="reviews">
+    <div class="reviews__inner">
+      <p class="section-eyebrow section-eyebrow--light">What People Are Saying</p>
+      <h2 class="section-title section-title--light">Loved by Vancouver</h2>
+      <div class="reviews__rating-hero" aria-label="4.9 stars out of 5, 129 Google reviews">
+        <span class="reviews__big-stars">★★★★★</span>
+        <span class="reviews__big-number">4.9</span>
+        <span class="reviews__big-label">/ 5 · 129 Google Reviews</span>
+      </div>
+
+      <div class="reviews__grid">
+
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"The best pasta in Vancouver you can find. Also the owner is super kind and friendly — you feel right at home the moment you walk in."</p>
+          <p class="review-card__author">— Google Reviewer</p>
+        </div>
+
+        <div class="review-card review-card--featured">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"My husband ordered the green pesto gnocchi and they melted in your mouth. All meals were made with extreme care and real Italian style."</p>
+          <p class="review-card__author">— Google Reviewer</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Great food, amazing service, excellent price. Fresh, good portions. 10/10 for everything — extremely kind and friendly staff."</p>
+          <p class="review-card__author">— Google Reviewer</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Fresh ingredients, good portions, cozy atmosphere, and a price that can't be beat. This place is a true hidden gem in Kitsilano."</p>
+          <p class="review-card__author">— Google Reviewer</p>
+        </div>
+
+        <div class="review-card review-card--featured">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Honestly one of the cosiest dining experiences in Vancouver. The tiramisu alone is worth making the trip. Don't sleep on this place!"</p>
+          <p class="review-card__author">— Google Reviewer</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Solo dining here feels so welcoming. The owner greets you like family. The carbonara is absolutely phenomenal — back every week."</p>
+          <p class="review-card__author">— Google Reviewer</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT / HOURS / MAP -->
+  <section class="visit" id="visit">
+    <div class="visit__inner">
+      <div class="visit__info">
+        <p class="section-eyebrow">Come Find Us</p>
+        <h2 class="section-title">Hours &amp; Location</h2>
+
+        <div class="visit__address">
+          <i data-lucide="map-pin" class="visit__icon"></i>
+          <div>
+            <strong>2708 W 4th Ave</strong><br />
+            Vancouver, BC V6K 3W2<br />
+            <em>Kitsilano neighbourhood</em>
+          </div>
+        </div>
+
+        <div class="visit__phone">
+          <i data-lucide="phone" class="visit__icon"></i>
+          <a href="tel:6047323727">(604) 732-3727</a>
+        </div>
+
+        <div class="visit__hours">
+          <h3>Hours of Operation</h3>
+          <table class="hours-table">
+            <tbody>
+              <tr><td>Monday</td><td>12:00 pm – 9:00 pm</td></tr>
+              <tr><td>Tuesday</td><td>12:00 pm – 9:00 pm</td></tr>
+              <tr><td>Wednesday</td><td>12:00 pm – 9:00 pm</td></tr>
+              <tr><td>Thursday</td><td>12:00 pm – 9:00 pm</td></tr>
+              <tr><td>Friday</td><td>12:00 pm – 9:00 pm</td></tr>
+              <tr><td>Saturday</td><td>12:00 pm – 9:00 pm</td></tr>
+              <tr><td>Sunday</td><td>12:00 pm – 9:00 pm</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="visit__services">
+          <span class="service-pill"><i data-lucide="utensils"></i> Dine-in</span>
+          <span class="service-pill"><i data-lucide="shopping-bag"></i> Takeout</span>
+          <span class="service-pill"><i data-lucide="bike"></i> Delivery</span>
+          <span class="service-pill"><i data-lucide="smartphone"></i> Order Online</span>
+        </div>
+      </div>
+
+      <div class="visit__map">
+        <a href="https://maps.google.com/?q=2708+W+4th+Ave+Vancouver+BC" target="_blank" rel="noopener" class="map-link" aria-label="Open in Google Maps">
+          <div class="map-placeholder">
+            <i data-lucide="map-pin" class="map-pin"></i>
+            <p class="map-address">2708 W 4th Ave<br />Vancouver, BC</p>
+            <p class="map-cta">Open in Google Maps →</p>
+            <div class="map-bg-decoration"></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-banner__inner">
+      <h2>Ready for the Best Pasta in Vancouver?</h2>
+      <p>Call ahead to reserve your spot — our intimate dining room fills up fast.</p>
+      <a href="tel:6047323727" class="btn btn--primary btn--large">Call (604) 732-3727</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo"><i data-lucide="utensils"></i> Napoli Pastas and More</span>
+        <p>Authentic Italian cuisine in the heart of Kitsilano, Vancouver.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#about">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit Us</a>
+        <a href="tel:6047323727">(604) 732-3727</a>
+      </div>
+      <div class="footer__social">
+        <p>2708 W 4th Ave, Vancouver, BC V6K 3W2</p>
+        <p>Open daily · 12:00 pm – 9:00 pm</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Napoli Pastas and More. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
